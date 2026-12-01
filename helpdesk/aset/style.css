@@ -1,0 +1,124 @@
+:root {
+  --ink: #1e293b;
+  --biru: #1e40af;
+  --abu: #64748b;
+  --garis: #cbd5e1;
+  --latar: #f1f5f9;
+  --merah: #b91c1c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--latar);
+  line-height: 1.5;
+}
+h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+.sub { color: var(--abu); margin: 0 0 1.5rem; }
+
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 1rem; flex-wrap: wrap;
+  background: var(--ink); color: #fff; padding: .6rem 1.25rem;
+}
+.brand { display: flex; align-items: center; gap: .6rem; font-weight: 600; }
+.brand img { width: 36px; height: 36px; background: #fff; border-radius: 50%; padding: 2px; }
+.akun { display: flex; align-items: center; gap: .75rem; font-size: .9rem; }
+.badge { background: #334155; padding: .15rem .6rem; border-radius: 999px; font-size: .8rem; }
+.tombol-keluar { color: #fff; text-decoration: underline; }
+
+.isi { max-width: 880px; margin: 0 auto; padding: 2rem 1.25rem; }
+
+.ringkasan { display: flex; gap: 1rem; flex-wrap: wrap; }
+.angka {
+  flex: 1 1 160px; background: #fff; border: 1px solid var(--garis);
+  padding: 1rem 1.25rem; display: flex; flex-direction: column;
+}
+.angka strong { font-size: 2rem; color: var(--biru); line-height: 1.1; }
+.angka span { color: var(--abu); }
+
+.kartu { background: #fff; border: 1px solid var(--garis); padding: 2rem; }
+.kartu-login { max-width: 420px; margin: 4vh auto 0; text-align: center; }
+.kartu-login form { text-align: left; }
+.logo-login { width: 96px; height: 96px; margin-bottom: .5rem; }
+.kartu-error { max-width: 520px; margin: 4vh auto 0; border-left: 4px solid var(--merah); }
+.kartu-error h1 { color: var(--merah); }
+
+label { display: block; font-weight: 600; margin: 1rem 0 .3rem; font-size: .9rem; }
+input[type=text], input[type=password] {
+  width: 100%; padding: .6rem .75rem; font: inherit;
+  border: 1px solid var(--garis); background: #fff;
+}
+input:focus-visible, .tombol:focus-visible { outline: 3px solid #93c5fd; outline-offset: 1px; }
+
+.tombol {
+  display: inline-block; background: var(--ink); color: #fff; border: 0;
+  padding: .65rem 1.25rem; font: inherit; font-weight: 600; cursor: pointer;
+  text-decoration: none;
+}
+.tombol:hover { background: #0f172a; }
+.tombol-penuh { width: 100%; margin-top: 1.5rem; }
+
+.pesan { padding: .6rem .8rem; margin: 1rem 0 0; text-align: left; font-size: .9rem; }
+.pesan-error { background: #fee2e2; color: #7f1d1d; border: 1px solid #fecaca; }
+.pesan-info { background: #dbeafe; color: #1e3a8a; border: 1px solid #bfdbfe; }
+
+.tautan { margin: 1.25rem 0 0; font-size: .9rem; color: var(--abu); }
+.tautan a { color: var(--biru); font-weight: 600; }
+
+/* ---------- Dashboard ---------- */
+.isi { max-width: 960px; }
+h2 { font-size: 1.1rem; margin: 2rem 0 .6rem; }
+.judul-baris { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.gulir { overflow-x: auto; }
+.tabel { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--garis); font-size: .92rem; }
+.tabel th { background: var(--ink); color: #fff; text-align: left; padding: .55rem .75rem; white-space: nowrap; }
+.tabel td { padding: .55rem .75rem; border-top: 1px solid var(--garis); vertical-align: top; }
+.tabel small { color: var(--abu); }
+.tabel .kosong { text-align: center; color: var(--abu); padding: 1.25rem; }
+.status { display: inline-block; padding: .1rem .55rem; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+.status-baru { background: #fef3c7; color: #92400e; }
+.status-diproses { background: #dbeafe; color: #1e3a8a; }
+.status-selesai { background: #dcfce7; color: #166534; }
+.pesan-sukses { background: #dcfce7; color: #14532d; border: 1px solid #bbf7d0; }
+.kartu-form { max-width: 640px; }
+.dua-kolom { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 560px) { .dua-kolom { grid-template-columns: 1fr; } }
+select, textarea, input[type=file] { width: 100%; padding: .6rem .75rem; font: inherit; border: 1px solid var(--garis); background: #fff; }
+textarea { resize: vertical; }
+.petunjuk { display: block; color: var(--abu); margin-top: .25rem; }
+.baris-tombol { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
+.tombol-abu { background: #fff; color: var(--ink); border: 1px solid var(--ink); }
+.tombol-abu:hover { background: var(--latar); }
+.tombol-kecil { padding: .3rem .7rem; font-size: .85rem; white-space: nowrap; }
+.form-baris { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; }
+.form-baris select, .form-baris input[type=text] { width: auto; min-width: 140px; padding: .3rem .5rem; font-size: .85rem; }
+
+/* ---------- Menu, pencarian, modal, pagination ---------- */
+.menu { display: flex; gap: .25rem; flex-wrap: wrap; background: #fff; border-bottom: 1px solid var(--garis); padding: 0 1.25rem; }
+.menu a { padding: .65rem .9rem; color: var(--ink); text-decoration: none; border-bottom: 3px solid transparent; font-weight: 600; font-size: .92rem; }
+.menu a:hover { background: var(--latar); }
+.menu a.aktif { border-bottom-color: var(--biru); color: var(--biru); }
+.tautan-kartu { text-decoration: none; color: inherit; }
+.tautan-kartu:hover { border-color: var(--biru); }
+.cari-bar { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+.cari-bar input[type=search], .cari-bar input[type=date] { padding: .5rem .7rem; font: inherit; border: 1px solid var(--garis); background: #fff; }
+.cari-bar input[type=search] { flex: 1 1 220px; }
+.cari-bar select { width: auto; padding: .5rem .7rem; }
+.cari-bar label { margin: 0; }
+.input-error { border-color: var(--merah) !important; }
+.error-js { display: block; color: var(--merah); margin-top: .25rem; font-size: .82rem; }
+.paginasi { display: flex; gap: .35rem; flex-wrap: wrap; margin-top: 1rem; }
+.paginasi a, .paginasi span { padding: .3rem .7rem; border: 1px solid var(--garis); background: #fff; color: var(--ink); text-decoration: none; font-size: .88rem; }
+.paginasi .aktif { background: var(--ink); color: #fff; border-color: var(--ink); }
+dialog.modal { border: 1px solid var(--ink); padding: 0; max-width: 560px; width: 92%; }
+dialog.modal::backdrop { background: rgba(15, 23, 42, .55); }
+.modal-isi { padding: 1.5rem; position: relative; }
+.modal-tutup { position: absolute; top: .5rem; right: .75rem; border: 0; background: none; font-size: 1.6rem; cursor: pointer; color: var(--abu); }
+.riwayat { padding-left: 1.2rem; font-size: .9rem; }
+tr[hidden] { display: none; }
+@media print {
+  .topbar, .menu, .tidak-cetak { display: none !important; }
+  body { background: #fff; }
+}
